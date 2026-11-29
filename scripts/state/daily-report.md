@@ -1,4 +1,4 @@
-_Generado: 2026-11-29T04:12:00.084997+00:00 · fuente datos: google_
+_Generado: 2026-11-29T16:33:55.525707+00:00 · fuente datos: google_
 
 ### Distribución actual del corpus
 
@@ -6,7 +6,7 @@ _Generado: 2026-11-29T04:12:00.084997+00:00 · fuente datos: google_
 |---|---:|---:|---:|
 | Inteligencia Artificial | 318 | 38% | 1 |
 | Industria 4.0 | 112 | 13% | — |
-| Ciberseguridad OT | 108 | 13% | — |
+| Ciberseguridad OT | 109 | 13% | — |
 | Mercado y Negocios | 93 | 11% | 1 |
 | PLC y Control | 89 | 11% | — |
 | Robótica | 70 | 8% | — |
