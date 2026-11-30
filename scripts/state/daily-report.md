@@ -1,4 +1,4 @@
-_Generado: 2026-11-30T04:45:31.679383+00:00 · fuente datos: google_
+_Generado: 2026-11-30T20:34:42.159452+00:00 · fuente datos: google_
 
 ### Distribución actual del corpus
 
@@ -9,7 +9,7 @@ _Generado: 2026-11-30T04:45:31.679383+00:00 · fuente datos: google_
 | Ciberseguridad OT | 109 | 13% | — |
 | Mercado y Negocios | 93 | 11% | 1 |
 | PLC y Control | 89 | 11% | — |
-| Robótica | 70 | 8% | — |
+| Robótica | 71 | 8% | — |
 | Energía y Sostenibilidad | 31 | 4% | — |
 | General | 15 | 2% | — |
 | Casos de Estudio | 6 | 1% | — |
