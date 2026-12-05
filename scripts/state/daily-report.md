@@ -21,3 +21,17 @@ Topadas a 1/run por sobre-representación: Inteligencia Artificial (38%), Mercad
 ### Keywords prioritarias (re-rank del agregador)
 
 `plc`, `scada`, `hmi`, `dcs`, `ladder`, `iec 61131`, `vfd`, `variable frequency drive`, `motion control`, `instrumentation`, `opc ua`, `field sensor`, `controller`, `automation controller`, `robot`, `cobot`, `collaborative robot`, `agv`, `amr`, `robotic arm`, `end effector`, `machine vision`, `robotics`, `pick and place`, `iiot`, `industrial iot`, `digital twin`, `mes`, `edge computing`, `smart factory` …
+
+### SEO — auditoría del corpus
+
+**Salud SEO: 86/100** · 849 artículos
+
+| Chequeo | Resultado |
+|---|---:|
+| Contenido corto (< 350 palabras) | 44 |
+| Meta descripción muy corta | 0 |
+| Títulos > 70 caracteres | 363 |
+| Títulos duplicados | 0 |
+| Huérfanos (< 2 enlaces entrantes) | 248 |
+
+**Pillar pages sugeridas** (temas con masa crítica): PLC y Control, Robótica, Inteligencia Artificial, Mercado y Negocios, Industria 4.0, Energía y Sostenibilidad, Ciberseguridad OT.
