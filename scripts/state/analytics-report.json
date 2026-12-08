@@ -1,9 +1,17 @@
 {
-  "generado": "2026-12-07T21:05:14.842102+00:00",
+  "generado": "2026-12-08T08:48:35.400331+00:00",
   "fuente_datos": "google",
   "ventana_dias": 28,
   "search_console": {
-    "top_queries": [],
+    "top_queries": [
+      {
+        "query": "glosario de terminos industriales",
+        "impresiones": 2,
+        "clics": 0,
+        "ctr": 0.0,
+        "posicion": 80.0
+      }
+    ],
     "huecos_contenido": []
   },
   "ga4": {}
