@@ -1,4 +1,4 @@
-_Generado: 2026-12-10T11:45:57.743214+00:00 · fuente datos: google_
+_Generado: 2026-12-11T07:50:42.343302+00:00 · fuente datos: google_
 
 ### Distribución actual del corpus
 
@@ -10,7 +10,7 @@ _Generado: 2026-12-10T11:45:57.743214+00:00 · fuente datos: google_
 | Mercado y Negocios | 93 | 11% | 1 |
 | PLC y Control | 90 | 11% | — |
 | Robótica | 71 | 8% | — |
-| Energía y Sostenibilidad | 32 | 4% | — |
+| Energía y Sostenibilidad | 33 | 4% | — |
 | General | 15 | 2% | — |
 | Casos de Estudio | 6 | 1% | — |
 
