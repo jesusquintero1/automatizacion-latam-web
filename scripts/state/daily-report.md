@@ -1,15 +1,15 @@
-_Generado: 2026-12-19T13:40:23.281123+00:00 · fuente datos: google_
+_Generado: 2026-12-19T14:25:16.147078+00:00 · fuente datos: google_
 
 ### Distribución actual del corpus
 
 | Categoría | Artículos | Share | Cuota hoy |
 |---|---:|---:|---:|
-| Inteligencia Artificial | 329 | 38% | 1 |
+| Inteligencia Artificial | 330 | 38% | 1 |
 | Industria 4.0 | 116 | 13% | — |
 | Ciberseguridad OT | 113 | 13% | — |
 | Mercado y Negocios | 93 | 11% | 1 |
-| PLC y Control | 91 | 10% | — |
-| Robótica | 74 | 9% | — |
+| PLC y Control | 92 | 11% | — |
+| Robótica | 74 | 8% | — |
 | Energía y Sostenibilidad | 33 | 4% | — |
 | General | 15 | 2% | — |
 | Casos de Estudio | 6 | 1% | — |
@@ -27,3 +27,17 @@ Topadas a 1/run por sobre-representación: Inteligencia Artificial (38%), Mercad
 | Query | Impresiones | Clics | CTR | Pos |
 |---|---:|---:|---:|---:|
 | glosario de terminos industriales | 2 | 0 | 0.0% | 80.0 |
+
+### SEO — auditoría del corpus
+
+**Salud SEO: 86/100** · 871 artículos
+
+| Chequeo | Resultado |
+|---|---:|
+| Contenido corto (< 350 palabras) | 44 |
+| Meta descripción muy corta | 0 |
+| Títulos > 70 caracteres | 367 |
+| Títulos duplicados | 0 |
+| Huérfanos (< 2 enlaces entrantes) | 263 |
+
+**Pillar pages sugeridas** (temas con masa crítica): PLC y Control, Robótica, Inteligencia Artificial, Mercado y Negocios, Industria 4.0, Energía y Sostenibilidad, Ciberseguridad OT.
