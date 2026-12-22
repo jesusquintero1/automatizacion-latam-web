@@ -1,10 +1,10 @@
-_Generado: 2026-12-19T19:23:55.645552+00:00 · fuente datos: google_
+_Generado: 2026-12-22T15:22:05.866289+00:00 · fuente datos: google_
 
 ### Distribución actual del corpus
 
 | Categoría | Artículos | Share | Cuota hoy |
 |---|---:|---:|---:|
-| Inteligencia Artificial | 330 | 38% | 1 |
+| Inteligencia Artificial | 331 | 38% | 1 |
 | Industria 4.0 | 116 | 13% | — |
 | Ciberseguridad OT | 113 | 13% | — |
 | Mercado y Negocios | 93 | 11% | 1 |
