@@ -27,3 +27,17 @@ Topadas a 1/run por sobre-representación: Inteligencia Artificial (38%), Mercad
 | Query | Impresiones | Clics | CTR | Pos |
 |---|---:|---:|---:|---:|
 | glosario de terminos industriales | 2 | 0 | 0.0% | 80.0 |
+
+### SEO — auditoría del corpus
+
+**Salud SEO: 86/100** · 877 artículos
+
+| Chequeo | Resultado |
+|---|---:|
+| Contenido corto (< 350 palabras) | 44 |
+| Meta descripción muy corta | 0 |
+| Títulos > 70 caracteres | 368 |
+| Títulos duplicados | 0 |
+| Huérfanos (< 2 enlaces entrantes) | 264 |
+
+**Pillar pages sugeridas** (temas con masa crítica): PLC y Control, Robótica, Inteligencia Artificial, Mercado y Negocios, Industria 4.0, Energía y Sostenibilidad, Ciberseguridad OT.
