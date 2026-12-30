@@ -1,16 +1,16 @@
-_Generado: 2026-12-29T16:01:53.564877+00:00 · fuente datos: google_
+_Generado: 2026-12-30T15:37:52.801068+00:00 · fuente datos: google_
 
 ### Distribución actual del corpus
 
 | Categoría | Artículos | Share | Cuota hoy |
 |---|---:|---:|---:|
-| Inteligencia Artificial | 338 | 38% | 1 |
+| Inteligencia Artificial | 339 | 38% | 1 |
 | Industria 4.0 | 116 | 13% | — |
 | Ciberseguridad OT | 114 | 13% | — |
 | Mercado y Negocios | 94 | 11% | 1 |
 | PLC y Control | 92 | 10% | — |
 | Robótica | 75 | 8% | — |
-| Energía y Sostenibilidad | 33 | 4% | — |
+| Energía y Sostenibilidad | 34 | 4% | — |
 | General | 15 | 2% | — |
 | Casos de Estudio | 6 | 1% | — |
 
