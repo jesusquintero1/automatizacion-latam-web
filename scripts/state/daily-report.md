@@ -1,4 +1,4 @@
-_Generado: 2026-12-30T15:37:52.801068+00:00 · fuente datos: google_
+_Generado: 2026-12-30T21:42:52.603048+00:00 · fuente datos: google_
 
 ### Distribución actual del corpus
 
@@ -11,7 +11,7 @@ _Generado: 2026-12-30T15:37:52.801068+00:00 · fuente datos: google_
 | PLC y Control | 92 | 10% | — |
 | Robótica | 75 | 8% | — |
 | Energía y Sostenibilidad | 34 | 4% | — |
-| General | 15 | 2% | — |
+| General | 16 | 2% | — |
 | Casos de Estudio | 6 | 1% | — |
 
 ### Razonamiento del plan
